@@ -1,0 +1,175 @@
+{
+  "issue_date": "2026-11-30",
+  "revision": 3,
+  "payload": {
+    "schema_version": 1,
+    "date": "2026-11-30",
+    "edition": "早报",
+    "captured_on": "2026-11-30",
+    "videos": {
+      "source": "douyin-search",
+      "national": [
+        {
+          "author": "好房有数上海新房",
+          "url": "https://www.douyin.com/video/7713128012012006885",
+          "published": "2026-11-28 15:56",
+          "likes": "3543",
+          "comments": "938",
+          "title": "普通人买房，千万别犯这3个错",
+          "likes_n": 3543,
+          "comments_n": 938,
+          "badge": "点赞、评论双第一"
+        },
+        {
+          "author": "牧心点金",
+          "url": "https://www.douyin.com/video/7712699959304585593",
+          "published": "2026-11-27 12:14",
+          "likes": "3062",
+          "comments": "80",
+          "title": "第142集 | 买房这样问",
+          "likes_n": 3062,
+          "comments_n": 80,
+          "badge": "评论第二"
+        },
+        {
+          "author": "6万安家的雪",
+          "url": "https://www.douyin.com/video/7712023834672754811",
+          "published": "2026-11-25 16:31",
+          "likes": "226",
+          "comments": "36",
+          "title": "花6万给自己买了市中心的房，我的买房经验，怎么避开荒的地方",
+          "likes_n": 226,
+          "comments_n": 36
+        },
+        {
+          "author": "王导不上班",
+          "url": "https://www.douyin.com/video/7712819865500912923",
+          "published": "2026-11-27 20:00",
+          "likes": "156",
+          "comments": "29",
+          "title": "买房成了我人生最后悔的决定",
+          "likes_n": 156,
+          "comments_n": 29
+        }
+      ],
+      "local": [
+        {
+          "author": "李小冷不冷",
+          "url": "https://www.douyin.com/video/7712305064622181632",
+          "published": "2026-11-26 17:20",
+          "likes": "4.5万",
+          "comments": "2627",
+          "title": "第336集 | 在重庆住进「云顶天宫」什么体验",
+          "likes_n": 45000,
+          "comments_n": 2627,
+          "badge": "点赞、评论双第一"
+        },
+        {
+          "author": "099289",
+          "url": "https://www.douyin.com/video/7712772529575841064",
+          "published": "2026-11-27 19:00",
+          "likes": "211",
+          "comments": "88",
+          "title": "35万在重庆拿下两室一厅，01年的我结束了租房漂泊生活",
+          "likes_n": 211,
+          "comments_n": 88,
+          "badge": "评论第二"
+        },
+        {
+          "author": "苏婉婉（求官方把视频推给女生版）",
+          "url": "https://www.douyin.com/video/7712293887470446258",
+          "published": "2026-11-26 09:59",
+          "likes": "319",
+          "comments": "65",
+          "title": "03女大学生月供880在重庆买房了",
+          "likes_n": 319,
+          "comments_n": 65
+        },
+        {
+          "author": "蜜三刀和冬瓜糖",
+          "url": "https://www.douyin.com/video/7713584264448576806",
+          "published": "2026-11-29 21:27",
+          "likes": "81",
+          "comments": "17",
+          "title": "第17集 | 选老破小的闭坑法则 | 20万买老破小真实看房记录",
+          "likes_n": 81,
+          "comments_n": 17
+        }
+      ]
+    },
+    "news": {
+      "industry": [
+        {
+          "date": "2026-11-30",
+          "source": "国家统计局 · 机构统计",
+          "title": "11月房地产业商务活动指数低于临界点",
+          "detail": "国家统计局公布的11月采购经理调查显示，非制造业商务活动指数为49.7%，与上月持平。房地产分行业指数低于50%的临界点，本次发布未列出该分行业的具体数值。",
+          "url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261130_1965955.html"
+        },
+        {
+          "date": "2026-11-28",
+          "source": "北辰实业 · 上交所公告",
+          "title": "北辰实业拟以北辰世纪中心申报商业不动产REITs",
+          "detail": "董事会于11月27日审议通过方案。公司拟设项目公司持有该资产，并计划参与战略配售，认购比例不低于基金发售份额的20%。发行尚需监管审核与批准。",
+          "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-28/601588_20261128_2DE6.pdf"
+        }
+      ],
+      "city": [
+        {
+          "date": "2026-11-28",
+          "source": "央广网 · 媒体报道",
+          "title": "重庆梁平体旅产业大会落地19个重点项目",
+          "detail": "11月27日，2026成渝体育产业联盟暨第十届重庆市体育旅游产业发展大会在梁平区开幕。报道显示，现场发布推介24项川渝体育旅游精品赛事、景区、线路、目的地，并举行重点项目集中签约，落地19个体旅产业重点项目。",
+          "url": "https://cq.cnr.cn/cq/20261128/t20261128_527886270.shtml"
+        }
+      ],
+      "regional": []
+    },
+    "market": [
+      {
+        "period": "2026 年 10 月 · 重庆中心城区",
+        "source": "贝壳研究院重庆分院",
+        "url": "https://app-moma.ke.com/09dbb06c-1f16-4265-a76b-d29534cf3574/#/preview/664109bb-2d99-4bb3-8c06-4791f6fe617c",
+        "comparison": [
+          {
+            "label": "成交均价（元/㎡）",
+            "new": "12,579",
+            "resale": "8,785"
+          },
+          {
+            "label": "均价环比",
+            "new": "−4.6%",
+            "resale": "+2.7%"
+          },
+          {
+            "label": "成交量环比",
+            "new": "+17%",
+            "resale": "+19.2%"
+          },
+          {
+            "label": "100 万元以内成交占比",
+            "new": "34%",
+            "resale": "70%"
+          }
+        ],
+        "note": "沿用最新已核验且获准公开的2026年10月月报。环比为与9月相比；二手房仅统计贝壳成交样本，不代表全市所有二手房。数据见月报第3、4、7页。"
+      }
+    ],
+    "topics": [
+      {
+        "title": "重庆买房做预算，先把总价、月供和持有成本拆开算",
+        "local": true
+      },
+      {
+        "title": "重庆中心城区新房和贝壳二手房，100万元以内成交占比为什么差这么多？",
+        "local": true
+      },
+      {
+        "title": "梁平新增体旅项目，周末置业客该先核对哪些配套兑现节点？",
+        "local": true
+      }
+    ],
+    "topics_note": "标题供自由发挥。楼市数据仅适用于2026年10月重庆中心城区及贝壳二手房成交样本；梁平项目以正式落地和后续建设信息为准。 ｜共享页联调 · A",
+    "footer": "2026年11月30日更新 · 抖音两栏互动数据于当日 11:23 复核，标题反映创作者原作品内容。资讯标注原文日期，市场数据标注统计周期。"
+  }
+}
